@@ -1,6 +1,6 @@
 Welcome to the Nonogram-Cats wiki!
 
-# Documentação: Jogo Nonogram Cats
+[# Documentação: Jogo Nonogram Cats](https://github.com/tistokkiinfoweb/Nonogram-Cats/wiki/Home/_edit)
 
 # 1. Visão Geral
 Tecnologia Utilizada:
