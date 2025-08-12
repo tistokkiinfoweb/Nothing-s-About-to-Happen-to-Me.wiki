@@ -26,22 +26,21 @@ Os nonogramas foram criados por Non Ishida, uma editora gráfica japonesa, em 19
 **Resolução de Nonogramas**
 
 * Exibição da grade do nonograma com dicas numéricas nas linhas e colunas
-* Clique esquerdo para preencher
-* Clique direito para marcar com "X"
+* Clique para preencher
+* Clique para marcar com "X"
 * Validação da solução ao completar o puzzle
 
-**puzzles de gatos**
+**puzzles da história**
 
-* Cada puzzle resolvido revela um gato pixelado
-* Sons de miado ao completar ou interagir com a grade
-* Contagem de puzzles completados no lado superior direito
+* Cada puzzle resolvido revela uma imagem
+* Sons ao completar ou interagir com a grade
 
 **Áudio e efeitos sonoros:**
 
 * Clique
 * Erro
 * Sucesso
-* Miados diferentes para puzzles resolvidos
+* Efeitos sonoros diferentes para puzzles resolvidos
 * Som ambiente
 
 
