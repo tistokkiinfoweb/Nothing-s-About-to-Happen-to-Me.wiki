@@ -1,16 +1,16 @@
-Welcome to the Nonogram-Cats wiki!
+Welcome to the Adventure-Cat wiki!
 
-# Documentação: Jogo Nonogram Cats
+# Documentação: Jogo Adventure Cat
 
 # 1. Visão Geral
 Tecnologia Utilizada:
- Python + Pygame + Numpy
+ Python + Pygame 
 
 Descrição: 
- Criação inspirada no jogo Meow Tower, utilizando a biblioteca Pygame e Numpy para renderização gráfica e lógica de jogo.
+ Criação inspirada no jogo Nameless Cat, utilizando a biblioteca Pygame para renderização gráfica e lógica de jogo.
 
-Objetivo: 
- Revelar imagens ocultas e contar histórias.
+Objetivo:  
+ Incentivar a adoção de animais de rua.
 
 # 2. Descrição Detalhada do Projeto
 
@@ -23,24 +23,24 @@ Os nonogramas foram criados por Non Ishida, uma editora gráfica japonesa, em 19
 
 # 2.1 Funcionalidades Principais
 
-**Resolução de Nonogramas**
+**Contação de histórias**
 
-* Exibição da grade do nonograma com dicas numéricas nas linhas e colunas
-* Clique para preencher
-* Clique para marcar com "X"
-* Validação da solução ao completar o puzzle
+* Exibição de caixas de mensagens 
+* Artes dos personagens e cenário
+* Clicar para pular a história
+* Inicio da trama
 
-**puzzles da história**
+**Desenvolvimento da história**
 
-* Cada puzzle resolvido revela uma imagem
-* Sons ao completar ou interagir com a grade
+* Cada obstáculo passado, um item a coletar
+* Sons ao completar ou movimentar
 
 **Áudio e efeitos sonoros:**
 
-* Clique
-* Erro
+* Pular
+* Conversas
 * Sucesso
-* Efeitos sonoros diferentes para puzzles resolvidos
+* Som da pausa
 * Som ambiente
 
 
@@ -48,15 +48,15 @@ Os nonogramas foram criados por Non Ishida, uma editora gráfica japonesa, em 19
 
 * Iniciar jogo
 * Sair
-* Grade e botões (resetar/verificar)
+* Pausa
 
 # 2.2 Arquitetura do Código
 
 ```
-Nonogram-Cats/
+Adventure-Cat/
 ├── main.py              # Ponto de entrada (inicialização do jogo)
 ├── game.py              # Lógica principal (controle geral do jogo)
-├── grid.py              # Gerenciamento da grade e validações
+├── tela.py              # tela personalizada
 ├── voice.py             # Comandos de voz e ativação
 ├── easteregg.py         # Lógica do Easter Egg
 │
@@ -65,12 +65,7 @@ Nonogram-Cats/
 │   ├── sounds.py        # Áudio (miado, efeitos especiais)
 │
 ├── utils/
-│   ├── loader.py        # Carregamento de puzzles (npy)
-│
-└── puzzles/
-    ├── cat_1.npy        # Puzzle: imagem do gato 1
-    ├── cat_2.npy
-    └── ...
+   ├── loader.py        # Carregamento de obstáculos
 ```
 
     
@@ -84,10 +79,9 @@ Nonogram-Cats/
 
 **Etapa 2 (Mês 2):**
 
-* Criação dos primeiros desafios Nonogramas.
-* Sistema de grids e marcações do tabuleiro.
-* Detecção de erros ao marcar o quadrado errado.
-* Lógica de linhas completas.
+* Criação dos obstáculos.
+* Sistema de movimentação.
+* Detecção de erros.
 
 **Etapa 3 (Mês 3):**
 
@@ -105,7 +99,7 @@ Nonogram-Cats/
 **Etapa 5 (Mês 5):**
 
 * Inspeção de erros ou bugs presentes no jogo.
-* Finalizar esboços com a arte definitiva dos nonogramas e gatos.
+* Finalizar esboços com a arte definitiva dos personagens principais e animais.
 
 **Etapa 6 (Mês 6):**
 
@@ -121,14 +115,13 @@ Nonogram-Cats/
 
 * Pygame – para renderizar gráficos e capturar eventos de input
 
-* NumPy – para manipular as grades dos puzzles como arrays
 
 ***Dependências (instaláveis com pip)***
 ```
-pip install pygame numpy
+pip install pygame 
 ```
   # 4.1 Exemplo de dependências (requirements.txt)
 * pygame>=2.1.0
-* numpy>=1.24
+
 
 
