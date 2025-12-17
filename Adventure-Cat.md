@@ -33,7 +33,6 @@ As vezes quando se está a beira do colapso, a melhor decisão é procurar ajuda
 
 **Áudio e efeitos sonoros:**
 
-* Pular
 * Conversas
 * Som da pausa
 * Som ambiente
