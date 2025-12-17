@@ -7,19 +7,16 @@ Tecnologia Utilizada:
  Python + Pygame 
 
 Descrição: 
- Criação inspirada no jogo Nameless Cat, utilizando a biblioteca Pygame para renderização gráfica e lógica de jogo.
+ Criação inspirada no jogo Nameless Cat e Milk outside a bag of milk outside a bag of milk, utilizando a biblioteca Pygame para renderização gráfica e lógica de jogo.
 
 Objetivo:  
  Incentivar a adoção de animais de rua.
 
 # 2. Descrição Detalhada do Projeto
 
-O que são Nonogramas?
+Até onde a solidão leva o ser humano?
 
- Nonogramas são desafios de quebra-cabeça lógicos, que consistem em preencher células de uma grade, criando uma imagem oculta, usando números como pistas. A resolução de nonogramas pode ser uma forma divertida e desafiadora de desenvolver habilidades de raciocínio lógico, atenção aos detalhes e paciência. 
-
-Curiosidade: 
-Os nonogramas foram criados por Non Ishida, uma editora gráfica japonesa, em 1988. 
+As vezes quando se está a beira do colapso, a melhor decisão é procurar ajuda. Mas se não encontrar, adote um companheiro para lhe sustentar no momentos mais dificéis. Um animal de rua merece amor e carinho como qualquer um, ajude ao próximo e a si mesmo.
 
 # 2.1 Funcionalidades Principais
 
@@ -32,14 +29,12 @@ Os nonogramas foram criados por Non Ishida, uma editora gráfica japonesa, em 19
 
 **Desenvolvimento da história**
 
-* Cada obstáculo passado, um item a coletar
-* Sons ao completar ou movimentar
+* Sons ao completar história ou movimentar
 
 **Áudio e efeitos sonoros:**
 
 * Pular
 * Conversas
-* Sucesso
 * Som da pausa
 * Som ambiente
 
@@ -48,24 +43,23 @@ Os nonogramas foram criados por Non Ishida, uma editora gráfica japonesa, em 19
 
 * Iniciar jogo
 * Sair
-* Pausa
 
 # 2.2 Arquitetura do Código
 
 ```
-Adventure-Cat/
-├── main.py              # Ponto de entrada (inicialização do jogo)
-├── game.py              # Lógica principal (controle geral do jogo)
-├── tela.py              # tela personalizada
-├── voice.py             # Comandos de voz e ativação
-├── easteregg.py         # Lógica do Easter Egg
+Adventure_cat/
 │
-├── ui/
-│   ├── render.py        # Renderização gráfica (Pygame)
-│   ├── sounds.py        # Áudio (miado, efeitos especiais)
+├── main.py
+├── config.py
 │
-├── utils/
-   ├── loader.py        # Carregamento de obstáculos
+├── estados/
+│   ├── menu.py        
+│   ├── historia.py
+│   └── exploracao.py
+│
+└── utils/
+    └── texto.py
+
 ```
 
     
@@ -73,21 +67,18 @@ Adventure-Cat/
 
 **Etapa 1 (Mês 1):**
 
-* Inicio das artes dos principais personagens e desafios.
+* Inicio das artes dos principais personagens e história.
 * Protótipo Básico (criação da interface).
 * Estrutura inicial do projeto.
 
 **Etapa 2 (Mês 2):**
 
-* Criação dos obstáculos.
 * Sistema de movimentação.
 * Detecção de erros.
 
 **Etapa 3 (Mês 3):**
 
-* Começar a fazer o comando de voz.
 * Organização do Esteregg.
-* Menu principal (pausa/game over).
 * Efeitos sonoros.
 
 **Etapa 4 (Mês 4):**
