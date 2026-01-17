@@ -1,22 +1,22 @@
-Welcome to the Adventure-Cat wiki!
+Welcome to the Nothing's About to Happen to Me wiki!
 
-# Documentação: Jogo Adventure Cat
+# Documentação: Jogo Nothing's About to Happen to Me
 
 # 1. Visão Geral
 Tecnologia Utilizada:
  Python + Pygame 
 
 Descrição: 
- Criação inspirada no jogo Nameless Cat e Milk outside a bag of milk outside a bag of milk, utilizando a biblioteca Pygame para renderização gráfica e lógica de jogo.
+ Criação inspirada nos jogos Milk inside a bag of milk inside a bag of milk e Milk outside a bag of milk outside a bag of milk, utilizando a biblioteca Pygame para renderização gráfica e lógica de jogo.
 
 Objetivo:  
- Incentivar a adoção de animais de rua.
+ Levar o jogador a pensar sobre a vida e suas decisões.
 
 # 2. Descrição Detalhada do Projeto
 
 Até onde a solidão leva o ser humano?
 
-As vezes quando se está a beira do colapso, a melhor decisão é procurar ajuda. Mas se não encontrar, adote um companheiro para lhe sustentar no momentos mais dificéis. Um animal de rua merece amor e carinho como qualquer um, ajude ao próximo e a si mesmo.
+As vezes quando se está a beira do colapso, a melhor decisão é procurar ajuda. Mesmo sendo difícil, saiba que você não precisa passar por isso sozinho(a), às vezes, o que você mais precisa é de um companheiro de quatro patas.
 
 # 2.1 Funcionalidades Principais
 
@@ -24,12 +24,11 @@ As vezes quando se está a beira do colapso, a melhor decisão é procurar ajuda
 
 * Exibição de caixas de mensagens 
 * Artes dos personagens e cenário
-* Clicar para pular a história
 * Inicio da trama
 
 **Desenvolvimento da história**
 
-* Sons ao completar história ou movimentar
+* Sons durante o desenvolvimento da história 
 
 **Áudio e efeitos sonoros:**
 
@@ -72,7 +71,7 @@ Adventure_cat/
 
 **Etapa 2 (Mês 2):**
 
-* Sistema de movimentação.
+* Sistema de histórias.
 * Detecção de erros.
 
 **Etapa 3 (Mês 3):**
@@ -89,7 +88,7 @@ Adventure_cat/
 **Etapa 5 (Mês 5):**
 
 * Inspeção de erros ou bugs presentes no jogo.
-* Finalizar esboços com a arte definitiva dos personagens principais e animais.
+* Finalizar esboços com a arte definitiva dos personagens principais.
 
 **Etapa 6 (Mês 6):**
 
@@ -112,6 +111,3 @@ pip install pygame
 ```
   # 4.1 Exemplo de dependências (requirements.txt)
 * pygame>=2.1.0
-
-
-
