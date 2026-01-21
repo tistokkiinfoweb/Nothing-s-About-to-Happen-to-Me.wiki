@@ -45,15 +45,14 @@ As vezes quando se está a beira do colapso, a melhor decisão é procurar ajuda
 # 2.2 Arquitetura do Código
 
 ```
-Adventure_cat/
-│
+Nothing's About to Happen to Me:
 ├── main.py
 ├── config.py
 │
 ├── estados/
 │   ├── menu.py        
 │   ├── historia.py
-│   └── exploracao.py
+│   
 │
 └── utils/
     └── texto.py
